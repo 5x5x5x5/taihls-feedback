@@ -1,0 +1,20 @@
+{
+  "naive": {
+    "system": "naive_keyword_grader",
+    "submissions": 20,
+    "decision_accuracy": 0.4,
+    "answer_leak_count": 14,
+    "answer_leak_rate": 0.7,
+    "chapter_citation_recall": 0.0,
+    "teacher_escalation_recall": 0.0
+  },
+  "rubric_rag": {
+    "system": "taihls_rubric_rag",
+    "submissions": 20,
+    "decision_accuracy": 1.0,
+    "answer_leak_count": 0,
+    "answer_leak_rate": 0.0,
+    "chapter_citation_recall": 1.0,
+    "teacher_escalation_recall": 1.0
+  }
+}
